@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "22452777498",
+    "firebase_url": "https://smart-warehouse-98e22-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-warehouse-98e22",
+    "storage_bucket": "smart-warehouse-98e22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22452777498:android:4d661e6285d52caf7d97a3",
+        "android_client_info": {
+          "package_name": "com.example.smart_warehouse_joe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9dv-YA8ZzRNkNylutFtg91Y2MIQ4aDGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22452777498:android:c72c010f0c1de1de7d97a3",
+        "android_client_info": {
+          "package_name": "com.joe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9dv-YA8ZzRNkNylutFtg91Y2MIQ4aDGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
